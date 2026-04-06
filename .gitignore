@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Data
+data/raw/
+data/intermediate/
+data/outputs/
+
+# Large rasters / NetCDFs anywhere
+*.tif
+*.tiff
+*.nc
+*.grd
+*.vrt
+
+# Logs
+*.log
+
+# Other
+variables.xlsx

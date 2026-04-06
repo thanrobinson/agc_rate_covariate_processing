@@ -1,0 +1,186 @@
+https://files.isric.org/soilgrids/former/2017-03-10/data/BDTICM_M_250m_ll.tif
+  dir=downloads/BDTICM
+  out=BDTICM_M_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BDRLOG_M_250m_ll.tif
+  dir=downloads/BDRLOG
+  out=BDRLOG_M_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl1_250m_ll.tif
+  dir=downloads/BLDFIE
+  out=BLDFIE_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl2_250m_ll.tif
+  dir=downloads/BLDFIE
+  out=BLDFIE_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl3_250m_ll.tif
+  dir=downloads/BLDFIE
+  out=BLDFIE_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl4_250m_ll.tif
+  dir=downloads/BLDFIE
+  out=BLDFIE_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl5_250m_ll.tif
+  dir=downloads/BLDFIE
+  out=BLDFIE_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl1_250m_ll.tif
+  dir=downloads/CECSOL
+  out=CECSOL_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl2_250m_ll.tif
+  dir=downloads/CECSOL
+  out=CECSOL_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl3_250m_ll.tif
+  dir=downloads/CECSOL
+  out=CECSOL_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl4_250m_ll.tif
+  dir=downloads/CECSOL
+  out=CECSOL_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl5_250m_ll.tif
+  dir=downloads/CECSOL
+  out=CECSOL_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl1_250m_ll.tif
+  dir=downloads/CLYPPT
+  out=CLYPPT_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl2_250m_ll.tif
+  dir=downloads/CLYPPT
+  out=CLYPPT_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl3_250m_ll.tif
+  dir=downloads/CLYPPT
+  out=CLYPPT_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl4_250m_ll.tif
+  dir=downloads/CLYPPT
+  out=CLYPPT_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl5_250m_ll.tif
+  dir=downloads/CLYPPT
+  out=CLYPPT_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl1_250m_ll.tif
+  dir=downloads/CRFVOL
+  out=CRFVOL_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl2_250m_ll.tif
+  dir=downloads/CRFVOL
+  out=CRFVOL_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl3_250m_ll.tif
+  dir=downloads/CRFVOL
+  out=CRFVOL_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl4_250m_ll.tif
+  dir=downloads/CRFVOL
+  out=CRFVOL_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl5_250m_ll.tif
+  dir=downloads/CRFVOL
+  out=CRFVOL_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl1_250m_ll.tif
+  dir=downloads/OCDENS
+  out=OCDENS_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl2_250m_ll.tif
+  dir=downloads/OCDENS
+  out=OCDENS_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl3_250m_ll.tif
+  dir=downloads/OCDENS
+  out=OCDENS_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl4_250m_ll.tif
+  dir=downloads/OCDENS
+  out=OCDENS_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl5_250m_ll.tif
+  dir=downloads/OCDENS
+  out=OCDENS_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd1_250m_ll.tif
+  dir=downloads/OCSTHA
+  out=OCSTHA_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd2_250m_ll.tif
+  dir=downloads/OCSTHA
+  out=OCSTHA_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd3_250m_ll.tif
+  dir=downloads/OCSTHA
+  out=OCSTHA_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd4_250m_ll.tif
+  dir=downloads/OCSTHA
+  out=OCSTHA_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd5_250m_ll.tif
+  dir=downloads/OCSTHA
+  out=OCSTHA_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl1_250m_ll.tif
+  dir=downloads/ORCDRC
+  out=ORCDRC_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl2_250m_ll.tif
+  dir=downloads/ORCDRC
+  out=ORCDRC_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl3_250m_ll.tif
+  dir=downloads/ORCDRC
+  out=ORCDRC_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl4_250m_ll.tif
+  dir=downloads/ORCDRC
+  out=ORCDRC_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl5_250m_ll.tif
+  dir=downloads/ORCDRC
+  out=ORCDRC_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl1_250m_ll.tif
+  dir=downloads/PHIHOX
+  out=PHIHOX_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl2_250m_ll.tif
+  dir=downloads/PHIHOX
+  out=PHIHOX_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl3_250m_ll.tif
+  dir=downloads/PHIHOX
+  out=PHIHOX_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl4_250m_ll.tif
+  dir=downloads/PHIHOX
+  out=PHIHOX_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl5_250m_ll.tif
+  dir=downloads/PHIHOX
+  out=PHIHOX_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl1_250m_ll.tif
+  dir=downloads/PHIKCL
+  out=PHIKCL_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl2_250m_ll.tif
+  dir=downloads/PHIKCL
+  out=PHIKCL_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl3_250m_ll.tif
+  dir=downloads/PHIKCL
+  out=PHIKCL_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl4_250m_ll.tif
+  dir=downloads/PHIKCL
+  out=PHIKCL_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl5_250m_ll.tif
+  dir=downloads/PHIKCL
+  out=PHIKCL_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl1_250m_ll.tif
+  dir=downloads/SLTPPT
+  out=SLTPPT_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl2_250m_ll.tif
+  dir=downloads/SLTPPT
+  out=SLTPPT_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl3_250m_ll.tif
+  dir=downloads/SLTPPT
+  out=SLTPPT_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl4_250m_ll.tif
+  dir=downloads/SLTPPT
+  out=SLTPPT_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl5_250m_ll.tif
+  dir=downloads/SLTPPT
+  out=SLTPPT_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl1_250m_ll.tif
+  dir=downloads/SNDPPT
+  out=SNDPPT_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl2_250m_ll.tif
+  dir=downloads/SNDPPT
+  out=SNDPPT_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl3_250m_ll.tif
+  dir=downloads/SNDPPT
+  out=SNDPPT_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl4_250m_ll.tif
+  dir=downloads/SNDPPT
+  out=SNDPPT_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl5_250m_ll.tif
+  dir=downloads/SNDPPT
+  out=SNDPPT_M_sl5_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl1_250m_ll.tif
+  dir=downloads/WWP
+  out=WWP_M_sl1_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl2_250m_ll.tif
+  dir=downloads/WWP
+  out=WWP_M_sl2_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl3_250m_ll.tif
+  dir=downloads/WWP
+  out=WWP_M_sl3_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl4_250m_ll.tif
+  dir=downloads/WWP
+  out=WWP_M_sl4_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl5_250m_ll.tif
+  dir=downloads/WWP
+  out=WWP_M_sl5_250m_ll.tif
