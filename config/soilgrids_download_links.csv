@@ -1,6 +1,6 @@
 Variable,Depth_Level,Filename,Download_URL
-BDTICM,Single,BDTICM_M_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/BDTICM_M_250m_ll.tif
 BDRLOG,Single,BDRLOG_M_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/BDRLOG_M_250m_ll.tif
+BDTICM,Single,BDTICM_M_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/BDTICM_M_250m_ll.tif
 BLDFIE,sl1,BLDFIE_M_sl1_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl1_250m_ll.tif
 BLDFIE,sl2,BLDFIE_M_sl2_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl2_250m_ll.tif
 BLDFIE,sl3,BLDFIE_M_sl3_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl3_250m_ll.tif
@@ -26,11 +26,11 @@ OCDENS,sl2,OCDENS_M_sl2_250m_ll.tif,https://files.isric.org/soilgrids/former/201
 OCDENS,sl3,OCDENS_M_sl3_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl3_250m_ll.tif
 OCDENS,sl4,OCDENS_M_sl4_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl4_250m_ll.tif
 OCDENS,sl5,OCDENS_M_sl5_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl5_250m_ll.tif
-OCSTHA,sl1,OCSTHA_M_sl1_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd1_250m_ll.tif
-OCSTHA,sl2,OCSTHA_M_sl2_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd2_250m_ll.tif
-OCSTHA,sl3,OCSTHA_M_sl3_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd3_250m_ll.tif
-OCSTHA,sl4,OCSTHA_M_sl4_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd4_250m_ll.tif
-OCSTHA,sl5,OCSTHA_M_sl5_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd5_250m_ll.tif
+OCSTHA,sl1,OCSTHA_M_sl1_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl1_250m_ll.tif
+OCSTHA,sl2,OCSTHA_M_sl2_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl2_250m_ll.tif
+OCSTHA,sl3,OCSTHA_M_sl3_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl3_250m_ll.tif
+OCSTHA,sl4,OCSTHA_M_sl4_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl4_250m_ll.tif
+OCSTHA,sl5,OCSTHA_M_sl5_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl5_250m_ll.tif
 ORCDRC,sl1,ORCDRC_M_sl1_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl1_250m_ll.tif
 ORCDRC,sl2,ORCDRC_M_sl2_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl2_250m_ll.tif
 ORCDRC,sl3,ORCDRC_M_sl3_250m_ll.tif,https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl3_250m_ll.tif

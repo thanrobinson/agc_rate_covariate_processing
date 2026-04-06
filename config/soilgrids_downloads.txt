@@ -1,186 +1,186 @@
-https://files.isric.org/soilgrids/former/2017-03-10/data/BDTICM_M_250m_ll.tif
-  dir=downloads/BDTICM
-  out=BDTICM_M_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/BDRLOG_M_250m_ll.tif
-  dir=downloads/BDRLOG
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BDRLOG
   out=BDRLOG_M_250m_ll.tif
+https://files.isric.org/soilgrids/former/2017-03-10/data/BDTICM_M_250m_ll.tif
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BDTICM
+  out=BDTICM_M_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl1_250m_ll.tif
-  dir=downloads/BLDFIE
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BLDFIE
   out=BLDFIE_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl2_250m_ll.tif
-  dir=downloads/BLDFIE
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BLDFIE
   out=BLDFIE_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl3_250m_ll.tif
-  dir=downloads/BLDFIE
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BLDFIE
   out=BLDFIE_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl4_250m_ll.tif
-  dir=downloads/BLDFIE
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BLDFIE
   out=BLDFIE_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/BLDFIE_M_sl5_250m_ll.tif
-  dir=downloads/BLDFIE
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/BLDFIE
   out=BLDFIE_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl1_250m_ll.tif
-  dir=downloads/CECSOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CECSOL
   out=CECSOL_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl2_250m_ll.tif
-  dir=downloads/CECSOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CECSOL
   out=CECSOL_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl3_250m_ll.tif
-  dir=downloads/CECSOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CECSOL
   out=CECSOL_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl4_250m_ll.tif
-  dir=downloads/CECSOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CECSOL
   out=CECSOL_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CECSOL_M_sl5_250m_ll.tif
-  dir=downloads/CECSOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CECSOL
   out=CECSOL_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl1_250m_ll.tif
-  dir=downloads/CLYPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CLYPPT
   out=CLYPPT_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl2_250m_ll.tif
-  dir=downloads/CLYPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CLYPPT
   out=CLYPPT_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl3_250m_ll.tif
-  dir=downloads/CLYPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CLYPPT
   out=CLYPPT_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl4_250m_ll.tif
-  dir=downloads/CLYPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CLYPPT
   out=CLYPPT_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CLYPPT_M_sl5_250m_ll.tif
-  dir=downloads/CLYPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CLYPPT
   out=CLYPPT_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl1_250m_ll.tif
-  dir=downloads/CRFVOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CRFVOL
   out=CRFVOL_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl2_250m_ll.tif
-  dir=downloads/CRFVOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CRFVOL
   out=CRFVOL_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl3_250m_ll.tif
-  dir=downloads/CRFVOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CRFVOL
   out=CRFVOL_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl4_250m_ll.tif
-  dir=downloads/CRFVOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CRFVOL
   out=CRFVOL_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/CRFVOL_M_sl5_250m_ll.tif
-  dir=downloads/CRFVOL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/CRFVOL
   out=CRFVOL_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl1_250m_ll.tif
-  dir=downloads/OCDENS
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCDENS
   out=OCDENS_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl2_250m_ll.tif
-  dir=downloads/OCDENS
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCDENS
   out=OCDENS_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl3_250m_ll.tif
-  dir=downloads/OCDENS
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCDENS
   out=OCDENS_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl4_250m_ll.tif
-  dir=downloads/OCDENS
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCDENS
   out=OCDENS_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/OCDENS_M_sl5_250m_ll.tif
-  dir=downloads/OCDENS
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCDENS
   out=OCDENS_M_sl5_250m_ll.tif
-https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd1_250m_ll.tif
-  dir=downloads/OCSTHA
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl1_250m_ll.tif
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCSTHA
   out=OCSTHA_M_sl1_250m_ll.tif
-https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd2_250m_ll.tif
-  dir=downloads/OCSTHA
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl2_250m_ll.tif
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCSTHA
   out=OCSTHA_M_sl2_250m_ll.tif
-https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd3_250m_ll.tif
-  dir=downloads/OCSTHA
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl3_250m_ll.tif
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCSTHA
   out=OCSTHA_M_sl3_250m_ll.tif
-https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd4_250m_ll.tif
-  dir=downloads/OCSTHA
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl4_250m_ll.tif
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCSTHA
   out=OCSTHA_M_sl4_250m_ll.tif
-https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sd5_250m_ll.tif
-  dir=downloads/OCSTHA
+https://files.isric.org/soilgrids/former/2017-03-10/data/OCSTHA_M_sl5_250m_ll.tif
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/OCSTHA
   out=OCSTHA_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl1_250m_ll.tif
-  dir=downloads/ORCDRC
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/ORCDRC
   out=ORCDRC_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl2_250m_ll.tif
-  dir=downloads/ORCDRC
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/ORCDRC
   out=ORCDRC_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl3_250m_ll.tif
-  dir=downloads/ORCDRC
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/ORCDRC
   out=ORCDRC_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl4_250m_ll.tif
-  dir=downloads/ORCDRC
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/ORCDRC
   out=ORCDRC_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/ORCDRC_M_sl5_250m_ll.tif
-  dir=downloads/ORCDRC
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/ORCDRC
   out=ORCDRC_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl1_250m_ll.tif
-  dir=downloads/PHIHOX
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIHOX
   out=PHIHOX_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl2_250m_ll.tif
-  dir=downloads/PHIHOX
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIHOX
   out=PHIHOX_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl3_250m_ll.tif
-  dir=downloads/PHIHOX
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIHOX
   out=PHIHOX_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl4_250m_ll.tif
-  dir=downloads/PHIHOX
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIHOX
   out=PHIHOX_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIHOX_M_sl5_250m_ll.tif
-  dir=downloads/PHIHOX
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIHOX
   out=PHIHOX_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl1_250m_ll.tif
-  dir=downloads/PHIKCL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIKCL
   out=PHIKCL_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl2_250m_ll.tif
-  dir=downloads/PHIKCL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIKCL
   out=PHIKCL_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl3_250m_ll.tif
-  dir=downloads/PHIKCL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIKCL
   out=PHIKCL_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl4_250m_ll.tif
-  dir=downloads/PHIKCL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIKCL
   out=PHIKCL_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/PHIKCL_M_sl5_250m_ll.tif
-  dir=downloads/PHIKCL
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/PHIKCL
   out=PHIKCL_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl1_250m_ll.tif
-  dir=downloads/SLTPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SLTPPT
   out=SLTPPT_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl2_250m_ll.tif
-  dir=downloads/SLTPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SLTPPT
   out=SLTPPT_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl3_250m_ll.tif
-  dir=downloads/SLTPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SLTPPT
   out=SLTPPT_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl4_250m_ll.tif
-  dir=downloads/SLTPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SLTPPT
   out=SLTPPT_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SLTPPT_M_sl5_250m_ll.tif
-  dir=downloads/SLTPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SLTPPT
   out=SLTPPT_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl1_250m_ll.tif
-  dir=downloads/SNDPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SNDPPT
   out=SNDPPT_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl2_250m_ll.tif
-  dir=downloads/SNDPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SNDPPT
   out=SNDPPT_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl3_250m_ll.tif
-  dir=downloads/SNDPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SNDPPT
   out=SNDPPT_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl4_250m_ll.tif
-  dir=downloads/SNDPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SNDPPT
   out=SNDPPT_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/SNDPPT_M_sl5_250m_ll.tif
-  dir=downloads/SNDPPT
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/SNDPPT
   out=SNDPPT_M_sl5_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl1_250m_ll.tif
-  dir=downloads/WWP
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/WWP
   out=WWP_M_sl1_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl2_250m_ll.tif
-  dir=downloads/WWP
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/WWP
   out=WWP_M_sl2_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl3_250m_ll.tif
-  dir=downloads/WWP
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/WWP
   out=WWP_M_sl3_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl4_250m_ll.tif
-  dir=downloads/WWP
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/WWP
   out=WWP_M_sl4_250m_ll.tif
 https://files.isric.org/soilgrids/former/2017-03-10/data/WWP_M_sl5_250m_ll.tif
-  dir=downloads/WWP
+  dir=/Users/nrobinson/Documents/projects/Natural_Forest_Regeneration/agc_rate_covariate_processing/data/raw/soilgrids/WWP
   out=WWP_M_sl5_250m_ll.tif
