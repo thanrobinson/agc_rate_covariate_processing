@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import argparse
-import sys
+
 
 import xarray as xr
 import rioxarray  # noqa: F401
